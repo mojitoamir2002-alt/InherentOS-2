@@ -1,1 +1,1 @@
-# InherentOS-2
+# InherentOS2
